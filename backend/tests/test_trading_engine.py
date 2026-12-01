@@ -12,7 +12,7 @@ os.environ["JWT_SECRET"] = "test-secret-key-that-is-at-least-32-characters-long"
 os.environ["APP_ENV"] = "development"
 
 from test_financial_models import client, setup_db, TestingSessionLocal
-from app.models import Account, CashLedger, Instrument, Order, OrderFill, Position, User
+from app.models import Account, CashLedger, Instrument, Order, Position, User
 from app.services.market_data import market_store
 from app.services.squareoff_service import execute_mis_squareoff
 
