@@ -53,6 +53,11 @@ Desktop.ini
 logs/
 *.sqlite3
 *.db
+*_tmp.py
+*_draft_extract.txt
+coverage/
+htmlcov/
+.coverage
 frontend/tsconfig.tsbuildinfo
 
 # Large Data & Market Streaming Recordings (>100MB)
